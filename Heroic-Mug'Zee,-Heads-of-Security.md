@@ -62,3 +62,5 @@ Zonemap:
 - **THE BOSS WILL GET ALL OF HIS ABILITIES AT ONCE**
 - **CANNOT RESET HIS ENERGY, It's a DPS race, either we kill him, or he kills us.**
 - **POP BL as soon as this phase starts**
+
+## [Video Guide](https://www.youtube.com/watch?v=PcGIlG2u0aQ&ab_channel=ReadyCheckPull)
