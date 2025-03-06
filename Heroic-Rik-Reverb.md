@@ -20,4 +20,5 @@
 - During the **intermission**, every amp will **glow one at a time**. The raid needs to **move to those amps**, as they will **knock us up and over the lethal ring** the boss casts.  
 
 **Rinse and repeat.**
-[Video guide](https://www.mythictrap.com/en/liberation-of-undermine/rik-reverb/heroic)
+
+## [Video guide](https://www.mythictrap.com/en/liberation-of-undermine/rik-reverb/heroic)
