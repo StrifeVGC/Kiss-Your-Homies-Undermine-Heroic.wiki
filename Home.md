@@ -1,3 +1,3 @@
-Welcome to the Kiss-Your-Homies-Undermine wiki!
+Welcome to the Kiss-Your-Homies-Undermine-Heroic wiki!
 
-This wiki will contain Undermine strats for every difficulty. It is as of now a WIP.
+This wiki will contain Undermine strats for Heroic. It is as of now a WIP.
