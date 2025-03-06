@@ -120,3 +120,5 @@ The strategy revolves around throwing the add coins into the boss and **COMPLETE
 Whenever the adds spawn, they will have a buff that stops them from dropping below 25% (see [Dark Lined Cuirass](#dark-lined-cuirass) for more info). **Zenta and Eazy** will throw the chips on the floor **INTO THE ADDS THAT ARE NOT THE SHOCK ADD. READ THAT AGAIN. NOT THE SHOCK ADD**
 
 When the adds are killed, **Zenta and Eazy** will stand on the add that died, pick up the coin, run close to the boss and click the extra action button to throw the coin into the boss, thus activating the combo for those two coins. Repeat this until P2, and then it's done.
+
+## [Video Guide](https://www.youtube.com/watch?v=k0QYN1tcNoA&ab_channel=ReadyCheckPull)
